@@ -3,336 +3,304 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>HotS Emergency Management | Michigan CPL &amp; Concealed Carry Training</title>
-  <meta name="description" content="Detroit and Southeast Michigan Concealed Pistol License (CPL) certification, Concealed Carry 201, and 1-on-1 private firearms instruction. Heavy on the Safety." />
-
-  <!-- Google Fonts: Oswald (Bold Condensed Display) & Source Sans 3 (Editorial Body) -->
+  <title>HotS Emergency Management | Michigan CPL &amp; Firearms Training</title>
+  <meta name="description" content="Heavy on the Safety — Practical Michigan CPL certification, Concealed Carry 201, and private firearms training in Detroit &amp; Southeast Michigan." />
+  <script src="https://cdn.tailwindcss.com"></script>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;600;700&family=Source+Sans+3:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet" />
-
-  <!-- Tailwind CSS -->
-  <script src="https://cdn.tailwindcss.com"></script>
-
-  <!-- Tally.so Official Embed Widget Script -->
-  <script async src="https://tally.so/widgets/embed.js"></script>
-
-  <script>
-    tailwind.config = {
-      theme: {
-        extend: {
-          colors: {
-            brand: {
-              black: '#0A0A0A',
-              charcoal: '#111111',
-              surface: '#18181B',
-              offwhite: '#F8F8F8',
-              red: '#C8102E',
-              darkred: '#9E0B22',
-              yellow: '#F59E0B',
-              amber: '#D97706'
-            }
-          },
-          fontFamily: {
-            display: ['Oswald', 'Impact', 'sans-serif'],
-            sans: ['"Source Sans 3"', 'system-ui', '-apple-system', 'sans-serif']
-          }
-        }
-      }
-    };
-  </script>
-
   <style>
     body {
-      font-family: 'Source Sans 3', sans-serif;
-      color: #111111;
+      font-family: 'Source Sans 3', -apple-system, BlinkMacSystemFont, sans-serif;
+      color: #0A0A0A;
       background-color: #FFFFFF;
     }
     h1, h2, h3, h4, .font-display {
       font-family: 'Oswald', sans-serif;
-      letter-spacing: 0.015em;
-    }
-    /* Editorial FAQ Accordion */
-    .faq-body {
-      max-height: 0;
-      overflow: hidden;
-      transition: max-height 0.25s ease-out;
-    }
-    .faq-row.open .faq-body {
-      max-height: 480px;
-    }
-    .faq-row.open .faq-chevron {
-      transform: rotate(180deg);
+      letter-spacing: 0.02em;
     }
   </style>
 </head>
-<body class="antialiased selection:bg-brand-yellow selection:text-brand-black">
+<body class="antialiased selection:bg-[#C8102E] selection:text-white">
 
-  <!-- =====================================================================
-       1. STICKY TOP NAVIGATION (Franck-Style Minimal Editorial Header)
-  ====================================================================== -->
-  <header class="sticky top-0 z-40 bg-brand-black/95 backdrop-blur-xs border-b border-zinc-800">
-    <!-- Subtle Top Red/Yellow Tactical Hairline -->
-    <div class="h-1 w-full bg-gradient-to-r from-brand-red via-brand-red to-brand-yellow"></div>
-
-    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-      <div class="flex items-center justify-between h-20">
-        
-        <!-- Left Wordmark -->
-        <a href="#" class="flex items-center gap-3 group">
-          <div class="w-1.5 h-9 bg-brand-red group-hover:bg-brand-yellow transition-colors"></div>
-          <div class="leading-none">
-            <span class="block font-display text-xl sm:text-2xl font-bold uppercase tracking-wide text-white">
-              HOTS EMERGENCY <span class="text-brand-yellow">MANAGEMENT</span>
-            </span>
-            <span class="block text-[11px] uppercase tracking-[0.22em] text-zinc-400 font-semibold mt-1">
-              Heavy on the Safety
-            </span>
-          </div>
-        </a>
-
-        <!-- Center Navigation Links -->
-        <nav class="hidden lg:flex items-center gap-9 text-sm font-semibold uppercase tracking-wider text-zinc-200">
-          <a href="#classes" class="hover:text-brand-yellow transition-colors">Upcoming Sessions</a>
-          <a href="#gallery" class="hover:text-brand-yellow transition-colors">Gallery</a>
-          <a href="#faq" class="hover:text-brand-yellow transition-colors">FAQ</a>
-        </nav>
-
-        <!-- Right Dual Action Buttons -->
-        <div class="hidden sm:flex items-center gap-3">
-          <button
-            type="button"
-            onclick="openRegistrationModal('1-on-1 Private Track', 'Custom Quote / By Appointment')"
-            class="border border-zinc-600 hover:border-brand-yellow text-white hover:text-brand-yellow font-display text-sm font-semibold uppercase tracking-wider px-4 py-2.5 rounded-sm transition-colors cursor-pointer">
-            Book Private
-          </button>
-          <a
-            href="#classes"
-            class="bg-brand-red hover:bg-brand-darkred text-white font-display text-sm font-bold uppercase tracking-wider px-5 py-2.5 rounded-sm transition-colors">
-            Register Now
-          </a>
-        </div>
-
-        <!-- Mobile Menu Button -->
-        <button id="mobile-toggle" type="button" aria-label="Open menu" class="lg:hidden p-2 text-zinc-200 hover:text-brand-yellow border border-zinc-800 rounded-sm">
-          <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
-            <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16"/>
-          </svg>
-        </button>
-      </div>
+  <!-- Top Utility / Safety Notice Bar -->
+  <div class="bg-[#0A0A0A] text-white border-b border-neutral-800 text-xs uppercase tracking-widest py-2 px-4">
+    <div class="max-w-6xl mx-auto flex flex-col sm:flex-row justify-between items-center gap-1">
+      <span class="text-[#F59E0B] font-semibold">Detroit &amp; Southeast Michigan · Heavy on the Safety</span>
+      <span class="text-neutral-300">Michigan State-Compliant CPL Certification</span>
     </div>
+  </div>
 
-    <!-- Mobile Drawer -->
-    <div id="mobile-drawer" class="hidden lg:hidden bg-brand-charcoal border-t border-zinc-800 px-4 pt-4 pb-6 space-y-3">
-      <a href="#classes" class="mobile-nav-link block py-2 text-white font-display uppercase tracking-wider text-lg">Upcoming Sessions</a>
-      <a href="#gallery" class="mobile-nav-link block py-2 text-zinc-300 font-display uppercase tracking-wider text-lg">Gallery</a>
-      <a href="#faq" class="mobile-nav-link block py-2 text-zinc-300 font-display uppercase tracking-wider text-lg">FAQ</a>
-      <div class="pt-3 grid grid-cols-2 gap-3 border-t border-zinc-800">
-        <button type="button" onclick="openRegistrationModal('1-on-1 Private Track', 'Custom Quote / By Appointment')" class="border border-brand-yellow text-brand-yellow font-display uppercase font-bold text-sm py-3 rounded-sm">
+  <!-- Sticky Editorial Header -->
+  <header class="sticky top-0 z-40 bg-[#0A0A0A] text-white border-b-2 border-[#C8102E]">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 h-20 flex items-center justify-between">
+      <!-- Brand Wordmark -->
+      <a href="#" class="flex items-center gap-3 group">
+        <div class="w-10 h-10 bg-[#C8102E] flex items-center justify-center font-display font-bold text-xl tracking-tighter text-white border border-white/20">
+          HotS
+        </div>
+        <div>
+          <span class="font-display font-bold text-xl sm:text-2xl uppercase tracking-wide block leading-none">
+            HotS Emergency Management
+          </span>
+          <span class="text-[11px] uppercase tracking-[0.2em] text-[#F59E0B] font-semibold block mt-0.5">
+            Heavy on the Safety
+          </span>
+        </div>
+      </a>
+
+      <!-- Desktop Navigation -->
+      <nav class="hidden md:flex items-center gap-8 text-sm font-semibold uppercase tracking-wider">
+        <div class="relative group">
+          <a href="#classes" class="hover:text-[#F59E0B] transition py-2 flex items-center gap-1">
+            Training <span class="text-xs text-[#F59E0B]">▾</span>
+          </a>
+          <div class="absolute left-0 mt-1 w-64 bg-[#0A0A0A] border border-neutral-700 shadow-2xl opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-150">
+            <a href="#classes" class="block px-4 py-3 text-xs hover:bg-[#C8102E] border-b border-neutral-800">Michigan Concealed Carry (CPL) — $99</a>
+            <a href="#classes" class="block px-4 py-3 text-xs hover:bg-[#C8102E] border-b border-neutral-800">Concealed Carry 201 — $50</a>
+            <a href="#classes" class="block px-4 py-3 text-xs hover:bg-[#C8102E]">1-on-1 Private Track</a>
+          </div>
+        </div>
+        <a href="#gallery" class="hover:text-[#F59E0B] transition">Range &amp; Classroom</a>
+        <a href="#faq" class="hover:text-[#F59E0B] transition">Michigan CPL FAQ</a>
+      </nav>
+
+      <!-- Desktop Dual CTAs -->
+      <div class="hidden md:flex items-center gap-3">
+        <button onclick="openRegModal('1-on-1 Private Track')" class="px-4 py-2.5 text-xs font-display font-bold uppercase tracking-wider border border-white text-white hover:bg-white hover:text-black transition">
           Book Private
         </button>
-        <a href="#classes" class="mobile-nav-link bg-brand-red text-white text-center font-display uppercase font-bold text-sm py-3 rounded-sm">
+        <button onclick="openRegModal('Michigan Concealed Carry (CPL) — $99')" class="px-5 py-2.5 text-xs font-display font-bold uppercase tracking-wider bg-[#C8102E] hover:bg-[#a50d25] text-white transition">
           Register Now
-        </a>
+        </button>
+      </div>
+
+      <!-- Mobile Menu Toggle -->
+      <button id="mobile-menu-btn" onclick="toggleMobileMenu()" aria-expanded="false" aria-controls="mobile-menu" class="md:hidden text-white p-2 focus:outline-none" aria-label="Toggle Menu">
+        <svg class="w-7 h-7" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16" />
+        </svg>
+      </button>
+    </div>
+
+    <!-- Mobile Navigation Drawer -->
+    <div id="mobile-menu" class="hidden md:hidden bg-[#0A0A0A] border-t border-neutral-800 px-4 pt-3 pb-6 space-y-3">
+      <a href="#classes" onclick="toggleMobileMenu()" class="block py-2 text-sm font-semibold uppercase tracking-wider border-b border-neutral-800">Courses &amp; Schedule</a>
+      <a href="#gallery" onclick="toggleMobileMenu()" class="block py-2 text-sm font-semibold uppercase tracking-wider border-b border-neutral-800">Range &amp; Classroom</a>
+      <a href="#faq" onclick="toggleMobileMenu()" class="block py-2 text-sm font-semibold uppercase tracking-wider border-b border-neutral-800">Michigan CPL FAQ</a>
+      <div class="pt-2 grid grid-cols-2 gap-3">
+        <button onclick="toggleMobileMenu(); openRegModal('1-on-1 Private Track')" class="py-3 text-xs font-display font-bold uppercase tracking-wider border border-white text-white">
+          Book Private
+        </button>
+        <button onclick="toggleMobileMenu(); openRegModal('Michigan Concealed Carry (CPL) — $99')" class="py-3 text-xs font-display font-bold uppercase tracking-wider bg-[#C8102E] text-white">
+          Register Now
+        </button>
       </div>
     </div>
   </header>
 
-  <!-- =====================================================================
-       2. HERO SECTION
-  ====================================================================== -->
-  <section class="bg-brand-black text-white border-b border-zinc-800">
-    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16 lg:py-24">
-      <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-14 items-center">
-        
-        <!-- Left Editorial Column -->
-        <div class="lg:col-span-7 space-y-6">
-          <h1 class="font-display text-4xl sm:text-6xl lg:text-[64px] font-bold uppercase leading-[1.03] tracking-tight text-white">
-            Confidence through competence. We are <span class="text-brand-yellow">Heavy on the Safety</span>
-          </h1>
+  <!-- Hero Section -->
+  <section class="bg-[#0A0A0A] text-white py-16 md:py-24 border-b-4 border-[#F59E0B]">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6">
+      <div class="max-w-4xl">
+        <h1 class="text-4xl sm:text-6xl md:text-7xl font-bold uppercase leading-[1.03] tracking-tight">
+          Confidence through competence. We are <span class="text-[#F59E0B]">Heavy on the Safety</span>
+        </h1>
+        <p class="mt-6 text-lg sm:text-2xl text-neutral-200 max-w-2xl leading-relaxed font-normal">
+          Self defense is community safety. Welcome to the neighborhood.
+        </p>
 
-          <p class="text-lg sm:text-xl text-zinc-300 leading-relaxed max-w-2xl font-normal">
-            Self defense is community safety. Welcome to the neighborhood.
-          </p>
-
-          <!-- Dual CTAs -->
-          <div class="flex flex-col sm:flex-row gap-4 pt-3">
-            <a href="#classes" class="inline-flex items-center justify-center gap-2 bg-brand-red hover:bg-brand-darkred text-white font-display font-bold uppercase tracking-wider text-base sm:text-lg px-8 py-4 rounded-sm transition-colors">
-              <span>View Upcoming Sessions</span>
-              <span>&rarr;</span>
-            </a>
-            <button
-              type="button"
-              onclick="openRegistrationModal('1-on-1 Private Track', 'Custom Quote / By Appointment')"
-              class="inline-flex items-center justify-center border border-white/70 hover:border-brand-yellow hover:text-brand-yellow text-white font-display font-bold uppercase tracking-wider text-base sm:text-lg px-8 py-4 rounded-sm transition-colors cursor-pointer">
-              Book Private Training
-            </button>
-          </div>
+        <div class="mt-9 flex flex-col sm:flex-row gap-4">
+          <a href="#classes" class="px-8 py-4 bg-[#C8102E] hover:bg-[#a50d25] text-white font-display font-bold uppercase tracking-wider text-base text-center transition">
+            View Upcoming Classes
+          </a>
+          <button onclick="openRegModal('1-on-1 Private Track')" class="px-8 py-4 bg-transparent border-2 border-white hover:bg-white hover:text-black text-white font-display font-bold uppercase tracking-wider text-base text-center transition">
+            Request Private Training
+          </button>
         </div>
+      </div>
 
-        <!-- Right Framed Photo Slot (#hero-photo) -->
-        <div class="lg:col-span-5">
-          <div class="relative bg-brand-surface border border-zinc-800 p-2.5 rounded-sm shadow-2xl">
-            <div class="aspect-[4/5] sm:aspect-[4/4] relative overflow-hidden bg-zinc-900">
-              <img
-                id="hero-photo"
-                src="https://placehold.co/800x850/141414/F59E0B?text=HERO+PHOTO+%28%23hero-photo%29%0AInstructor+%2F+Range+Portrait"
-                alt="HotS Emergency Management Michigan CPL Instruction"
-                class="w-full h-full object-cover"
-              />
-              <div class="absolute top-3 left-3 bg-brand-black/90 border-l-2 border-brand-yellow px-3 py-1.5">
-                <span class="font-display text-xs uppercase tracking-widest text-white font-bold">
-                  MCL 28.425j Certified
-                </span>
-              </div>
-            </div>
-            <div class="pt-2.5 px-1 flex items-center justify-between text-xs text-zinc-400">
-              <span class="uppercase tracking-wider font-semibold text-zinc-300">HotS Emergency Management</span>
-              <span class="text-brand-yellow font-semibold">Southeast Michigan</span>
-            </div>
-          </div>
+      <!-- PHOTO SLOT 1: Hero Image -->
+      <div id="hero-photo" class="mt-12 md:mt-16">
+        <div class="w-full h-[320px] sm:h-[440px] md:h-[500px] bg-neutral-900 border-2 border-neutral-700 flex flex-col items-center justify-center text-center p-6">
+          <span class="px-3 py-1 bg-[#F59E0B] text-black font-display font-bold uppercase text-xs tracking-widest mb-3">
+            Photo Slot 1 · Hero Banner
+          </span>
+          <p class="text-neutral-300 font-semibold text-base">Replace with <code class="text-[#F59E0B]">images/hero-classroom.jpg</code></p>
+          <p class="text-neutral-500 text-xs mt-1">Recommended: Wide landscape range or classroom instruction photo (1600×900)</p>
         </div>
-
       </div>
     </div>
   </section>
 
-  <!-- =====================================================================
-       3. CREDENTIAL TICKER / AUTHORITY BAR
-  ====================================================================== -->
-  <div class="bg-brand-charcoal border-b border-zinc-800 text-zinc-200">
-    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-4">
-      <div class="flex flex-wrap items-center justify-center lg:justify-between gap-x-6 gap-y-2 text-xs sm:text-sm font-display uppercase tracking-[0.14em] font-semibold">
-        <span>Certified &amp; Insured Instructor</span>
-        <span class="text-brand-red">&#9670;</span>
-        <span>Michigan CPL Compliant</span>
-        <span class="text-brand-yellow">&#9670;</span>
-        <span>Neighborhood Readiness</span>
-      </div>
+  <!-- Single-Line Diamond Credential Bar -->
+  <div class="bg-[#FFFFFF] text-[#0A0A0A] border-b-2 border-black py-5 px-4">
+    <div class="max-w-6xl mx-auto flex flex-wrap items-center justify-center gap-x-6 gap-y-2 text-xs sm:text-sm font-display font-bold uppercase tracking-widest text-center">
+      <span>Certified &amp; Insured Instructor</span>
+      <span class="text-[#C8102E]">◆</span>
+      <span>MCL 28.425j Michigan CPL Compliant</span>
+      <span class="text-[#C8102E]">◆</span>
+      <span>Neighborhood Readiness</span>
     </div>
   </div>
 
-  <!-- =====================================================================
-       4. UPCOMING SESSIONS & COURSE OFFERINGS (#classes)
-  ====================================================================== -->
-  <section id="classes" class="py-20 lg:py-28 bg-white border-b border-zinc-200">
-    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-      
-      <div class="flex flex-col md:flex-row md:items-end justify-between mb-12 gap-4">
+  <!-- Upcoming Sessions / Courses & Registration -->
+  <section id="classes" class="py-16 md:py-24 bg-[#FFFFFF]">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6">
+      <div class="flex flex-col md:flex-row md:items-end justify-between border-b-2 border-black pb-6 mb-12 gap-4">
         <div>
-          <p class="text-xs sm:text-sm font-bold uppercase tracking-[0.2em] text-brand-red mb-2">
-            UPCOMING SESSIONS
-          </p>
-          <h2 class="font-display text-3xl sm:text-5xl font-bold uppercase text-brand-black">
-            Courses &amp; Registration
+          <span class="text-xs font-display font-bold uppercase tracking-[0.2em] text-[#C8102E] block mb-2">
+            Courses &amp; Schedule
+          </span>
+          <h2 class="text-3xl sm:text-5xl font-bold uppercase tracking-tight text-black">
+            Upcoming Sessions
           </h2>
         </div>
-        <p class="text-zinc-600 max-w-md text-base">
-          Choose your course below to complete your student registration through <strong>Tally</strong> and lock in your seat via <strong>Stripe</strong>.
+        <p class="text-sm text-neutral-700 max-w-md">
+          Select your preferred weekend date for the Michigan CPL class or reserve a seat below.
         </p>
       </div>
 
-      <!-- 3-Card Course Grid -->
-      <div class="grid grid-cols-1 md:grid-cols-3 gap-7">
-        
-        <!-- Course 1: Michigan Concealed Carry (CPL) — $99 -->
-        <div class="border border-zinc-200 hover:border-brand-black bg-white rounded-sm flex flex-col justify-between transition-colors shadow-xs">
-          <div class="p-7 space-y-5">
-            <div class="flex items-center justify-between">
-              <span class="bg-brand-red text-white font-display text-xs font-bold uppercase tracking-widest px-2.5 py-1 rounded-sm">
-                8-HOUR CERTIFICATION
-              </span>
-              <span class="font-display text-3xl font-bold text-brand-black">$99</span>
-            </div>
+      <!-- 3-Column Course Grid -->
+      <div class="grid grid-cols-1 lg:grid-cols-3 gap-8 items-stretch">
 
-            <div>
-              <h3 class="font-display text-2xl font-bold uppercase text-brand-black">
+        <!-- Course 1: Michigan Concealed Carry (CPL) — $99 -->
+        <div class="bg-white border-2 border-black flex flex-col justify-between shadow-[6px_6px_0px_#0A0A0A]">
+          <div>
+            <div class="bg-[#0A0A0A] text-white px-6 py-4 flex items-center justify-between border-b-2 border-[#C8102E]">
+              <span class="text-xs font-display font-bold uppercase tracking-widest text-[#F59E0B]">State Certification</span>
+              <span class="font-display font-bold text-2xl text-white">$99</span>
+            </div>
+            <div class="p-6 sm:p-8">
+              <h3 class="text-2xl sm:text-3xl font-bold uppercase text-black leading-tight">
                 Michigan Concealed Carry (CPL)
               </h3>
-              <p class="text-sm font-semibold text-brand-red mt-1">
-                State-Approved Classroom + Live-Fire Qualification
+              <p class="mt-2 text-xs font-bold uppercase tracking-wider text-[#C8102E]">
+                8-Hour Course · Classroom + Live-Fire Qualification
               </p>
+              <p class="mt-4 text-neutral-800 text-base leading-relaxed">
+                Complete Michigan state-compliant training required to apply for your Concealed Pistol License. Covers firearm safety, defensive pistol fundamentals, Michigan self-defense law, and live-fire range qualification.
+              </p>
+
+              <!-- December 2026 Weekend Date Selector (Excludes 12-12-2026) -->
+              <div class="mt-5">
+                <label for="cpl-date-select" class="block text-xs font-display font-bold uppercase tracking-wider text-black mb-1.5">
+                  Select December 2026 Date (Fri / Sat / Sun)
+                </label>
+                <select id="cpl-date-select" class="w-full border-2 border-black bg-neutral-50 px-3.5 py-2.5 text-sm font-semibold text-black focus:outline-none focus:border-[#C8102E]">
+                  <option value="2026-12-04">Friday, December 4, 2026 (12-04-2026)</option>
+                  <option value="2026-12-05">Saturday, December 5, 2026 (12-05-2026)</option>
+                  <option value="2026-12-06">Sunday, December 6, 2026 (12-06-2026)</option>
+                  <option value="2026-12-11">Friday, December 11, 2026 (12-11-2026)</option>
+                  <option value="2026-12-13">Sunday, December 13, 2026 (12-13-2026)</option>
+                  <option value="2026-12-18">Friday, December 18, 2026 (12-18-2026)</option>
+                  <option value="2026-12-19">Saturday, December 19, 2026 (12-19-2026)</option>
+                  <option value="2026-12-20">Sunday, December 20, 2026 (12-20-2026)</option>
+                  <option value="2026-12-25">Friday, December 25, 2026 (12-25-2026)</option>
+                  <option value="2026-12-26">Saturday, December 26, 2026 (12-26-2026)</option>
+                  <option value="2026-12-27">Sunday, December 27, 2026 (12-27-2026)</option>
+                </select>
+              </div>
+
+              <ul class="mt-6 space-y-2.5 text-sm text-neutral-900 border-t border-neutral-200 pt-5">
+                <li class="flex items-start gap-2.5">
+                  <span class="text-[#C8102E] font-bold">■</span>
+                  <span>Meets all MCL 28.425j statutory requirements</span>
+                </li>
+                <li class="flex items-start gap-2.5">
+                  <span class="text-[#C8102E] font-bold">■</span>
+                  <span>Official certificate issued upon completion</span>
+                </li>
+                <li class="flex items-start gap-2.5">
+                  <span class="text-[#C8102E] font-bold">■</span>
+                  <span>Beginner-friendly, safety-first range coaching</span>
+                </li>
+              </ul>
             </div>
-
-            <p class="text-sm text-zinc-600 leading-relaxed border-t border-zinc-100 pt-4">
-              Full Michigan statutory CPL certification course (MCL 28.425j). Covers safe gun handling, pistol mechanics, Michigan self-defense &amp; carry laws, and 3+ hours of supervised range qualification so you can submit your County Clerk application with confidence.
-            </p>
           </div>
-
-          <div class="px-7 pb-7">
-            <button
-              type="button"
-              onclick="openRegistrationModal('Michigan Concealed Carry (CPL) — 8-Hour Course', '$99')"
-              class="w-full bg-brand-black hover:bg-brand-red text-white font-display font-bold uppercase tracking-wider text-sm py-3.5 px-5 rounded-sm transition-colors cursor-pointer">
-              Register for CPL ($99) &rarr;
+          <div class="px-6 sm:px-8 pb-8 pt-2 space-y-2.5">
+            <button onclick="openRegModal('Michigan Concealed Carry (CPL) — $99', getSelectedCplDate())" class="w-full py-3.5 bg-[#C8102E] hover:bg-[#a50d25] text-white font-display font-bold uppercase tracking-wider text-sm transition">
+              Register — $99
             </button>
           </div>
         </div>
 
         <!-- Course 2: Concealed Carry 201 — $50 -->
-        <div class="border border-zinc-200 hover:border-brand-black bg-white rounded-sm flex flex-col justify-between transition-colors shadow-xs">
-          <div class="p-7 space-y-5">
-            <div class="flex items-center justify-between">
-              <span class="bg-brand-yellow text-brand-black font-display text-xs font-bold uppercase tracking-widest px-2.5 py-1 rounded-sm">
-                4-HOUR FOLLOW-UP
-              </span>
-              <span class="font-display text-3xl font-bold text-brand-black">$50</span>
+        <div class="bg-white border-2 border-black flex flex-col justify-between shadow-[6px_6px_0px_#0A0A0A]">
+          <div>
+            <div class="bg-[#0A0A0A] text-white px-6 py-4 flex items-center justify-between border-b-2 border-[#F59E0B]">
+              <span class="text-xs font-display font-bold uppercase tracking-widest text-[#F59E0B]">Next-Step Skills</span>
+              <span class="font-display font-bold text-2xl text-white">$50</span>
             </div>
-
-            <div>
-              <h3 class="font-display text-2xl font-bold uppercase text-brand-black">
+            <div class="p-6 sm:p-8">
+              <h3 class="text-2xl sm:text-3xl font-bold uppercase text-black leading-tight">
                 Concealed Carry 201
               </h3>
-              <p class="text-sm font-semibold text-brand-red mt-1">
-                &ldquo;I took the CPL class, now what?&rdquo;
+              <p class="mt-2 text-xs font-bold uppercase tracking-wider text-[#C8102E]">
+                4-Hour Course · “I Took the CPL Class, Now What?”
               </p>
+              <p class="mt-4 text-neutral-800 text-base leading-relaxed">
+                Built specifically for newly licensed CPL holders ready to bridge the gap between passing the basic class and carrying responsibly every day.
+              </p>
+              <ul class="mt-6 space-y-2.5 text-sm text-neutral-900 border-t border-neutral-200 pt-5">
+                <li class="flex items-start gap-2.5">
+                  <span class="text-[#C8102E] font-bold">■</span>
+                  <span>Safe holster selection, carry positions &amp; garment clearing</span>
+                </li>
+                <li class="flex items-start gap-2.5">
+                  <span class="text-[#C8102E] font-bold">■</span>
+                  <span>Live-fire draw stroke, recoil control &amp; reload mechanics</span>
+                </li>
+                <li class="flex items-start gap-2.5">
+                  <span class="text-[#C8102E] font-bold">■</span>
+                  <span>Dry-fire practice routines you can run safely at home</span>
+                </li>
+              </ul>
             </div>
-
-            <p class="text-sm text-zinc-600 leading-relaxed border-t border-zinc-100 pt-4">
-              A focused 4-hour practical workshop designed to bridge the gap between getting your card and carrying daily. Covers everyday carry (EDC) holster setup, clearing cover garments, safe draw strokes, emergency reloads, malfunction clearing, and live-fire defensive drills.
-            </p>
           </div>
-
-          <div class="px-7 pb-7">
-            <button
-              type="button"
-              onclick="openRegistrationModal('Concealed Carry 201 — 4-Hour Course', '$50')"
-              class="w-full bg-brand-black hover:bg-brand-red text-white font-display font-bold uppercase tracking-wider text-sm py-3.5 px-5 rounded-sm transition-colors cursor-pointer">
-              Register for CC 201 ($50) &rarr;
+          <div class="px-6 sm:px-8 pb-8 pt-2 space-y-2.5">
+            <button onclick="openRegModal('Concealed Carry 201 — $50')" class="w-full py-3.5 bg-black hover:bg-[#C8102E] text-white font-display font-bold uppercase tracking-wider text-sm transition">
+              Register — $50
             </button>
           </div>
-        <!-- Course 3: 1-on-1 Private Track (Price Omitted) -->
-        <div class="border-2 border-brand-black bg-brand-charcoal text-white rounded-sm flex flex-col justify-between shadow-sm">
-          <div class="p-7 space-y-5">
-            <div class="flex items-center justify-between">
-              <span class="bg-white text-brand-black font-display text-xs font-bold uppercase tracking-widest px-2.5 py-1 rounded-sm">
-                PRIVATE TRACK
-              </span>
-              <span class="font-display text-xs font-bold uppercase tracking-widest text-brand-yellow">
-                BY APPOINTMENT
-              </span>
-            </div>
+        </div>
 
-            <div>
-              <h3 class="font-display text-2xl font-bold uppercase text-white">
+        <!-- Course 3: 1-on-1 Private Track (Price Omitted) -->
+        <div class="bg-white border-2 border-black flex flex-col justify-between shadow-[6px_6px_0px_#0A0A0A]">
+          <div>
+            <div class="bg-[#0A0A0A] text-white px-6 py-4 flex items-center justify-between border-b-2 border-neutral-700">
+              <span class="text-xs font-display font-bold uppercase tracking-widest text-[#F59E0B]">Custom Coaching</span>
+              <span class="font-display font-bold text-sm uppercase tracking-wider text-neutral-300">By Appointment</span>
+            </div>
+            <div class="p-6 sm:p-8">
+              <h3 class="text-2xl sm:text-3xl font-bold uppercase text-black leading-tight">
                 1-on-1 Private Track
               </h3>
-              <p class="text-sm font-semibold text-brand-yellow mt-1">
-                Scheduled to Your Calendar &bull; Metro Detroit
+              <p class="mt-2 text-xs font-bold uppercase tracking-wider text-[#C8102E]">
+                Focused Coaching · Tailored Pace &amp; Objectives
               </p>
+              <p class="mt-4 text-neutral-800 text-base leading-relaxed">
+                Dedicated individual or small-group range and classroom instruction built around your exact experience level, schedule, and defensive goals.
+              </p>
+              <ul class="mt-6 space-y-2.5 text-sm text-neutral-900 border-t border-neutral-200 pt-5">
+                <li class="flex items-start gap-2.5">
+                  <span class="text-[#C8102E] font-bold">■</span>
+                  <span>First-time handgun orientation &amp; confidence building</span>
+                </li>
+                <li class="flex items-start gap-2.5">
+                  <span class="text-[#C8102E] font-bold">■</span>
+                  <span>Diagnostic accuracy, trigger control &amp; malfunction clearing</span>
+                </li>
+                <li class="flex items-start gap-2.5">
+                  <span class="text-[#C8102E] font-bold">■</span>
+                  <span>Private family or household readiness sessions</span>
+                </li>
+              </ul>
             </div>
-
-            <p class="text-sm text-zinc-300 leading-relaxed border-t border-zinc-800 pt-4">
-              Dedicated one-on-one range coaching tailored to your exact goals—whether you are a first-time gun owner building safe fundamentals, diagnosing grip and recoil control, zeroing an optic, or progressing your concealed carry skills at your own pace.
-            </p>
           </div>
-
-          <div class="px-7 pb-7">
-            <button
-              type="button"
-              onclick="openRegistrationModal('1-on-1 Private Track', 'Custom Quote / By Appointment')"
-              class="w-full bg-brand-yellow hover:bg-amber-400 text-brand-black font-display font-bold uppercase tracking-wider text-sm py-3.5 px-5 rounded-sm transition-colors cursor-pointer">
-              Book Private Session &rarr;
+          <div class="px-6 sm:px-8 pb-8 pt-2">
+            <button onclick="openRegModal('1-on-1 Private Track')" class="w-full py-3.5 border-2 border-black bg-white hover:bg-black hover:text-white text-black font-display font-bold uppercase tracking-wider text-sm transition">
+              Request Private Session
             </button>
           </div>
         </div>
@@ -341,330 +309,231 @@
     </div>
   </section>
 
-  <!-- =====================================================================
-       6. RANGE & TRAINING GALLERY (Two Photo Slots)
-  ====================================================================== -->
-  <section id="gallery" class="py-20 lg:py-28 bg-brand-black text-white border-b border-zinc-800">
-    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-      
-      <div class="flex flex-col md:flex-row md:items-end justify-between mb-12 gap-4">
-        <div>
-          <p class="text-xs sm:text-sm font-bold uppercase tracking-[0.2em] text-brand-yellow mb-2">
-            ON THE LINE &amp; IN THE CLASSROOM
-          </p>
-          <h2 class="font-display text-3xl sm:text-5xl font-bold uppercase text-white">
-            Training Gallery
-          </h2>
-        </div>
-        <p class="text-zinc-400 max-w-md text-base">
-          Disciplined classroom preparation paired with supervised live-fire repetitions on Southeast Michigan ranges.
-        </p>
-      </div>
-
-      <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
-        <!-- Gallery Photo 1 -->
-        <div class="bg-brand-surface border border-zinc-800 p-3 rounded-sm">
-          <div class="aspect-[16/10] bg-zinc-900 overflow-hidden">
-            <img
-              id="gallery-photo-1"
-              src="https://placehold.co/800x500/18181B/F59E0B?text=GALLERY+PHOTO+1+%28%23gallery-photo-1%29%0AClassroom+or+Equipment+Setup"
-              alt="Classroom instruction and safety briefing"
-              class="w-full h-full object-cover"
-            />
-          </div>
-          <div class="pt-3 px-1 flex items-center justify-between text-xs text-zinc-400">
-            <span class="font-display uppercase tracking-wider text-white font-semibold">Classroom &amp; Legal Briefing</span>
-            <span class="text-brand-yellow">MCL 28.425j Curriculum</span>
-          </div>
-        </div>
-
-        <!-- Gallery Photo 2 -->
-        <div class="bg-brand-surface border border-zinc-800 p-3 rounded-sm">
-          <div class="aspect-[16/10] bg-zinc-900 overflow-hidden">
-            <img
-              id="gallery-photo-2"
-              src="https://placehold.co/800x500/18181B/C8102E?text=GALLERY+PHOTO+2+%28%23gallery-photo-2%29%0ALive-Fire+Range+Line"
-              alt="Live fire range coaching and qualification"
-              class="w-full h-full object-cover"
-            />
-          </div>
-          <div class="pt-3 px-1 flex items-center justify-between text-xs text-zinc-400">
-            <span class="font-display uppercase tracking-wider text-white font-semibold">Live-Fire Range Coaching</span>
-            <span class="text-brand-red">Heavy on the Safety</span>
-          </div>
-        </div>
-      </div>
-
-    </div>
-  </section>
-
-  <!-- =====================================================================
-       7. ACCORDION FAQ SECTION (#faq)
-  ====================================================================== -->
-  <section id="faq" class="py-20 lg:py-28 bg-white border-b border-zinc-200">
-    <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
-      
-      <div class="mb-12">
-        <p class="text-xs sm:text-sm font-bold uppercase tracking-[0.2em] text-brand-red mb-2">
-          FREQUENTLY ASKED QUESTIONS
-        </p>
-        <h2 class="font-display text-3xl sm:text-5xl font-bold uppercase text-brand-black">
-          Straight Answers Before You Register
+  <!-- Range & Classroom Gallery Section -->
+  <section id="gallery" class="py-16 md:py-24 bg-neutral-100 border-t-2 border-b-2 border-black">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6">
+      <div class="mb-10">
+        <span class="text-xs font-display font-bold uppercase tracking-[0.2em] text-[#C8102E] block mb-2">
+          On The Line &amp; In The Classroom
+        </span>
+        <h2 class="text-3xl sm:text-5xl font-bold uppercase tracking-tight text-black">
+          Training Environment
         </h2>
       </div>
 
-      <div class="divide-y divide-zinc-200 border-t border-b border-zinc-200">
-        
-        <!-- FAQ 1 -->
-        <div class="faq-row">
-          <button type="button" class="faq-btn w-full py-5 text-left flex items-center justify-between gap-4 font-display text-xl font-bold uppercase text-brand-black hover:text-brand-red transition-colors cursor-pointer">
-            <span>Do I need to own a handgun before taking the Michigan CPL class?</span>
-            <span class="faq-chevron text-brand-red text-lg transition-transform duration-200">&#9662;</span>
-          </button>
-          <div class="faq-body">
-            <p class="pb-6 text-zinc-600 text-base leading-relaxed">
-              No. Many students earn their Michigan CPL certificate before buying their first pistol so they can learn proper grip, fit, and safe handling first. Just note on your Tally registration form if you need a range handgun rental for the live-fire portion.
-            </p>
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+        <!-- PHOTO SLOT 2: Gallery Photo 1 -->
+        <div id="gallery-photo-1">
+          <div class="w-full aspect-[4/3] bg-neutral-900 border-2 border-black flex flex-col items-center justify-center text-center p-6">
+            <span class="px-3 py-1 bg-[#C8102E] text-white font-display font-bold uppercase text-xs tracking-widest mb-3">
+              Photo Slot 2 · Classroom / Gear
+            </span>
+            <p class="text-neutral-200 font-semibold text-base">Replace with <code class="text-[#F59E0B]">images/gallery-classroom.jpg</code></p>
+            <p class="text-neutral-400 text-xs mt-1">Recommended: 4:3 aspect ratio (1200×900)</p>
           </div>
         </div>
 
-        <!-- FAQ 2 -->
-        <div class="faq-row">
-          <button type="button" class="faq-btn w-full py-5 text-left flex items-center justify-between gap-4 font-display text-xl font-bold uppercase text-brand-black hover:text-brand-red transition-colors cursor-pointer">
-            <span>Who is Concealed Carry 201 ($50) designed for?</span>
-            <span class="faq-chevron text-brand-red text-lg transition-transform duration-200">&#9662;</span>
-          </button>
-          <div class="faq-body">
-            <p class="pb-6 text-zinc-600 text-base leading-relaxed">
-              Concealed Carry 201 is built specifically for folks who already completed their basic CPL class and are asking, <em>&ldquo;Now what?&rdquo;</em> Over 4 focused hours, we cover safe draw strokes from concealment, holster selection, garment clearing, reloads, malfunction clearances, and realistic defensive drills that standard CPL courses don&rsquo;t have time to cover.
-            </p>
+        <!-- PHOTO SLOT 3: Gallery Photo 2 -->
+        <div id="gallery-photo-2">
+          <div class="w-full aspect-[4/3] bg-neutral-900 border-2 border-black flex flex-col items-center justify-center text-center p-6">
+            <span class="px-3 py-1 bg-[#F59E0B] text-black font-display font-bold uppercase text-xs tracking-widest mb-3">
+              Photo Slot 3 · Live-Fire Range
+            </span>
+            <p class="text-neutral-200 font-semibold text-base">Replace with <code class="text-[#F59E0B]">images/gallery-line.jpg</code></p>
+            <p class="text-neutral-400 text-xs mt-1">Recommended: 4:3 aspect ratio (1200×900)</p>
           </div>
         </div>
-
-        <!-- FAQ 3 -->
-        <div class="faq-row">
-          <button type="button" class="faq-btn w-full py-5 text-left flex items-center justify-between gap-4 font-display text-xl font-bold uppercase text-brand-black hover:text-brand-red transition-colors cursor-pointer">
-            <span>What should I bring to class and range qualification?</span>
-            <span class="faq-chevron text-brand-red text-lg transition-transform duration-200">&#9662;</span>
-          </button>
-          <div class="faq-body">
-            <p class="pb-6 text-zinc-600 text-base leading-relaxed">
-              Bring a valid Michigan driver&rsquo;s license or state ID, your unloaded pistol in a locked case (if bringing your own), <strong>50 rounds of factory brass-cased FMJ ammunition</strong> (100 rounds recommended for Concealed Carry 201), ANSI-rated eye and ear protection, a crew-neck shirt, and closed-toe shoes. Never bring live ammunition into the classroom.
-            </p>
-          </div>
-        </div>
-
-        <!-- FAQ 4 -->
-        <div class="faq-row">
-          <button type="button" class="faq-btn w-full py-5 text-left flex items-center justify-between gap-4 font-display text-xl font-bold uppercase text-brand-black hover:text-brand-red transition-colors cursor-pointer">
-            <span>How do I schedule a 1-on-1 Private Track session?</span>
-            <span class="faq-chevron text-brand-red text-lg transition-transform duration-200">&#9662;</span>
-          </button>
-          <div class="faq-body">
-            <p class="pb-6 text-zinc-600 text-base leading-relaxed">
-              Click <strong>Book Private</strong> anywhere on the page to submit your preferred days, location preference in Southeast Michigan, and training focus (new shooter orientation, recoil control, optic zeroing, or concealed draw work). We will confirm your range slot right away.
-            </p>
-          </div>
-        </div>
-
       </div>
     </div>
   </section>
 
-  <!-- =====================================================================
-       8. CLOSING BANNER & FOOTER
-  ====================================================================== -->
-  <section class="bg-brand-black text-white py-20 lg:py-24 border-b-4 border-brand-red">
-    <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center space-y-6">
-      <p class="text-xs sm:text-sm font-bold uppercase tracking-[0.22em] text-brand-yellow">
-        HEAVY ON THE SAFETY &middot; SOUTHEAST MICHIGAN
-      </p>
+  <!-- Michigan CPL FAQ Section -->
+  <section id="faq" class="py-16 md:py-24 bg-[#FFFFFF]">
+    <div class="max-w-4xl mx-auto px-4 sm:px-6">
+      <div class="mb-12">
+        <span class="text-xs font-display font-bold uppercase tracking-[0.2em] text-[#C8102E] block mb-2">
+          Before You Register
+        </span>
+        <h2 class="text-3xl sm:text-5xl font-bold uppercase tracking-tight text-black">
+          Michigan CPL Questions
+        </h2>
+      </div>
 
-      <h2 class="font-display text-4xl sm:text-6xl font-bold uppercase leading-[1.05] text-white">
-        Self Defense Is Community Safety. <br />
-        <span class="text-brand-red">Welcome to the Neighborhood.</span>
-      </h2>
+      <div class="divide-y-2 divide-black border-t-2 border-b-2 border-black">
+        <details class="group py-6" open>
+          <summary class="flex items-center justify-between cursor-pointer list-none font-display font-bold text-xl sm:text-2xl uppercase text-black">
+            <span>Do I need to own a handgun before taking the Michigan CPL class?</span>
+            <span class="text-[#C8102E] text-2xl group-open:rotate-45 transition-transform">+</span>
+          </summary>
+          <p class="mt-4 text-neutral-800 text-base leading-relaxed">
+            No. If you have not purchased a firearm yet, note it on your registration form so we can arrange a range rental or loaner pistol for the live-fire qualification portion.
+          </p>
+        </details>
 
-      <p class="text-lg text-zinc-300 max-w-2xl mx-auto leading-relaxed">
-        Step onto the line with disciplined instruction, practical skills, and zero shortcuts.
-      </p>
+        <details class="group py-6">
+          <summary class="flex items-center justify-between cursor-pointer list-none font-display font-bold text-xl sm:text-2xl uppercase text-black">
+            <span>What do I need to bring on class day?</span>
+            <span class="text-[#C8102E] text-2xl group-open:rotate-45 transition-transform">+</span>
+          </summary>
+          <p class="mt-4 text-neutral-800 text-base leading-relaxed">
+            Bring a valid government-issued photo ID, eye and ear protection, closed-toe shoes, a crew-neck shirt (no low-cut tops on the firing line), and your unloaded handgun in a secure case with at least 50–100 rounds of factory brass-cased ammunition if bringing your own firearm.
+          </p>
+        </details>
 
-      <div class="pt-4 flex flex-col sm:flex-row items-center justify-center gap-4">
-        <a href="#classes" class="w-full sm:w-auto inline-flex items-center justify-center bg-brand-red hover:bg-brand-darkred text-white font-display font-bold uppercase tracking-wider text-lg px-9 py-4 rounded-sm transition-colors">
-          Register for Class &rarr;
-        </a>
-        <button
-          type="button"
-          onclick="openRegistrationModal('1-on-1 Private Track', 'Custom Quote / By Appointment')"
-          class="w-full sm:w-auto inline-flex items-center justify-center border border-zinc-600 hover:border-brand-yellow text-zinc-200 hover:text-brand-yellow font-display font-bold uppercase tracking-wider text-lg px-8 py-4 rounded-sm transition-colors cursor-pointer">
-          Book Private Session
+        <details class="group py-6">
+          <summary class="flex items-center justify-between cursor-pointer list-none font-display font-bold text-xl sm:text-2xl uppercase text-black">
+            <span>How does the Michigan CPL application process work after class?</span>
+            <span class="text-[#C8102E] text-2xl group-open:rotate-45 transition-transform">+</span>
+          </summary>
+          <p class="mt-4 text-neutral-800 text-base leading-relaxed">
+            Upon completing all 8 hours of classroom and range instruction, you receive your signed certificate of completion. You will take that certificate to your County Clerk’s office, submit your CPL application, and complete fingerprinting.
+          </p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- High-Contrast Dark Footer -->
+  <footer class="bg-[#0A0A0A] text-white border-t-4 border-[#C8102E] py-14 px-4 sm:px-6">
+    <div class="max-w-6xl mx-auto flex flex-col md:flex-row justify-between items-start md:items-center gap-8">
+      <div>
+        <div class="flex items-center gap-3">
+          <span class="px-2.5 py-1 bg-[#C8102E] font-display font-bold text-lg text-white">HotS</span>
+          <span class="font-display font-bold text-2xl uppercase tracking-wide">HotS Emergency Management</span>
+        </div>
+        <p class="text-[#F59E0B] text-xs font-display font-bold uppercase tracking-[0.2em] mt-2">
+          Heavy on the Safety · Detroit &amp; Southeast Michigan
+        </p>
+        <p class="text-neutral-400 text-sm mt-3 max-w-md">
+          Self defense is community safety. Welcome to the neighborhood.
+        </p>
+      </div>
+
+      <div class="flex flex-col sm:flex-row gap-4">
+        <button onclick="openRegModal('Michigan Concealed Carry (CPL) — $99', getSelectedCplDate())" class="px-6 py-3 bg-[#C8102E] hover:bg-[#a50d25] text-white font-display font-bold uppercase tracking-wider text-xs transition">
+          Register for CPL ($99)
+        </button>
+        <button onclick="openRegModal('1-on-1 Private Track')" class="px-6 py-3 border border-white hover:bg-white hover:text-black text-white font-display font-bold uppercase tracking-wider text-xs transition">
+          Book Private Training
         </button>
       </div>
     </div>
-  </section>
 
-  <footer class="bg-brand-charcoal text-zinc-400 pt-14 pb-10">
-    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-      <div class="grid grid-cols-1 md:grid-cols-3 gap-10 pb-12 border-b border-zinc-800">
-        
-        <div class="space-y-3">
-          <div class="font-display text-xl font-bold uppercase tracking-wide text-white">
-            HOTS EMERGENCY <span class="text-brand-yellow">MANAGEMENT</span>
-          </div>
-          <p class="text-sm text-zinc-400 leading-relaxed">
-            Heavy on the Safety. State-compliant Michigan Concealed Pistol License (CPL) certification, Concealed Carry 201, and 1-on-1 private instruction across Detroit and Southeast Michigan.
-          </p>
-        </div>
-
-        <div>
-          <h4 class="font-display text-sm font-bold uppercase tracking-widest text-white mb-4">Courses</h4>
-          <ul class="space-y-2.5 text-sm">
-            <li><a href="#classes" class="hover:text-brand-yellow transition-colors">Michigan Concealed Carry (CPL) &mdash; $99</a></li>
-            <li><a href="#classes" class="hover:text-brand-yellow transition-colors">Concealed Carry 201 (4-Hour) &mdash; $50</a></li>
-            <li><a href="#classes" class="hover:text-brand-yellow transition-colors">1-on-1 Private Track &mdash; By Appointment</a></li>
-            <li><a href="#faq" class="hover:text-brand-yellow transition-colors">Student FAQ</a></li>
-          </ul>
-        </div>
-
-        <div>
-          <h4 class="font-display text-sm font-bold uppercase tracking-widest text-white mb-4">Compliance &amp; Service Area</h4>
-          <p class="text-sm text-zinc-400 leading-relaxed mb-3">
-            All CPL courses meet or exceed Michigan Compiled Laws <strong class="text-zinc-200">MCL 28.425j</strong> (5+ hours classroom, 3+ hours live-fire range). Certificates valid 5 years for County Clerk application.
-          </p>
-          <p class="text-xs uppercase tracking-wider text-brand-yellow font-semibold">
-            Wayne &bull; Oakland &bull; Macomb &bull; Washtenaw Counties
-          </p>
-        </div>
-
-      </div>
-
-      <div class="pt-8 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4 text-xs text-zinc-500">
-        <p class="max-w-3xl">
-          Educational instruction regarding Michigan firearm statutes does not constitute formal legal representation. Always verify current Michigan Compiled Laws (MCL 28.421 et seq.).
-        </p>
-        <p class="shrink-0 text-zinc-400">
-          &copy; <span id="footer-year"></span> HotS Emergency Management.
-        </p>
-      </div>
+    <div class="max-w-6xl mx-auto mt-10 pt-6 border-t border-neutral-800 flex flex-col sm:flex-row justify-between items-center text-xs text-neutral-500 gap-2">
+      <span>&copy; <span id="year"></span> HotS Emergency Management. All rights reserved.</span>
+      <span>Safety First · Every Range · Every Session</span>
     </div>
   </footer>
 
-  <!-- =====================================================================
-       9. TALLY.SO + STRIPE REGISTRATION MODAL
-  ====================================================================== -->
-  <div id="reg-modal" class="fixed inset-0 z-50 hidden items-center justify-center bg-black/80 p-4 backdrop-blur-xs">
-    <div class="bg-white border-2 border-brand-black rounded-sm max-w-2xl w-full max-h-[90vh] flex flex-col shadow-2xl overflow-hidden">
-      
-      <div class="bg-brand-black text-white px-6 py-4 flex items-center justify-between border-b-2 border-brand-red">
+  <!-- Course Registration Modal -->
+  <div id="reg-modal" class="fixed inset-0 z-50 hidden bg-black/80 backdrop-blur-xs flex items-center justify-center p-4" role="dialog" aria-modal="true" aria-labelledby="modal-course-title">
+    <div class="bg-white border-2 border-black max-w-2xl w-full shadow-2xl overflow-hidden">
+      <div class="bg-[#0A0A0A] text-white px-6 py-4 flex items-center justify-between border-b-2 border-[#C8102E]">
         <div>
-          <span class="text-[11px] font-bold uppercase tracking-[0.2em] text-brand-yellow block">HotS Emergency Management</span>
-          <h3 class="font-display text-xl font-bold uppercase">Student Registration &amp; Checkout</h3>
+          <span class="text-[11px] uppercase tracking-widest text-[#F59E0B] font-bold block">Course Registration</span>
+          <h3 id="modal-course-title" class="font-display font-bold text-xl uppercase tracking-wide">
+            Michigan Concealed Carry (CPL) — $99
+          </h3>
         </div>
-        <button type="button" onclick="closeRegistrationModal()" aria-label="Close modal" class="text-zinc-400 hover:text-white p-1.5 cursor-pointer">
-          <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12"/></svg>
+        <button onclick="closeRegModal()" class="text-neutral-400 hover:text-white text-2xl leading-none px-2" aria-label="Close modal">
+          &times;
         </button>
       </div>
 
-      <div class="p-6 overflow-y-auto space-y-5">
-        <div class="bg-brand-offwhite border-l-4 border-brand-yellow px-4 py-3 flex items-center justify-between text-sm">
-          <span>Course: <strong id="modal-selected-date" class="text-brand-black"></strong></span>
-          <span>Tuition: <strong id="modal-selected-price" class="font-display text-lg text-brand-red"></strong></span>
-        </div>
-
-        <div id="tally-container">
-          <div class="border border-dashed border-zinc-300 bg-zinc-50 p-6 text-center space-y-3 rounded-sm">
-            <p class="font-display text-lg font-bold uppercase text-brand-black">
-              Tally.so + Stripe Checkout Ready
-            </p>
-            <p class="text-sm text-zinc-600 max-w-md mx-auto leading-relaxed">
-              Paste your 6-character Tally Form ID into <code class="bg-zinc-200 px-1.5 py-0.5 rounded text-xs font-mono">const TALLY_FORM_ID = "";</code> at the bottom of <code class="bg-zinc-200 px-1.5 py-0.5 rounded text-xs font-mono">index.html</code> to embed your Tally registration form and Stripe payment block with <code class="bg-zinc-200 px-1.5 py-0.5 rounded text-xs font-mono">class_date</code> pre-filled.
-            </p>
-          </div>
-        </div>
+      <div id="reg-container" class="p-6 sm:p-8">
+        <!-- Populated dynamically when opened -->
       </div>
-
     </div>
   </div>
 
-  <!-- =====================================================================
-       10. VANILLA JAVASCRIPT (GitHub Pages Static Compatible)
-  ====================================================================== -->
   <script>
-    /**
-     * Paste your Tally.so Form ID below (e.g. "wxyz12" from https://tally.so/r/wxyz12)
-     */
-    const TALLY_FORM_ID = "";
+    // Set current footer year
+    document.getElementById('year').textContent = new Date().getFullYear();
 
-    document.getElementById('footer-year').textContent = new Date().getFullYear();
+    // Optional registration form ID (leave empty to show scheduling summary / request fallback)
+    const REGISTRATION_FORM_ID = "";
 
-    // Mobile Menu Toggle
-    const mobileToggle = document.getElementById('mobile-toggle');
-    const mobileDrawer = document.getElementById('mobile-drawer');
-    mobileToggle.addEventListener('click', () => {
-      mobileDrawer.classList.toggle('hidden');
-    });
-    document.querySelectorAll('.mobile-nav-link').forEach(el => {
-      el.addEventListener('click', () => mobileDrawer.classList.add('hidden'));
-    });
+    function toggleMobileMenu() {
+      const menu = document.getElementById('mobile-menu');
+      const btn = document.getElementById('mobile-menu-btn');
+      const isHidden = menu.classList.toggle('hidden');
+      btn.setAttribute('aria-expanded', String(!isHidden));
+    }
 
-    // Editorial FAQ Accordion
-    document.querySelectorAll('.faq-btn').forEach(btn => {
-      btn.addEventListener('click', () => {
-        const row = btn.parentElement;
-        const wasOpen = row.classList.contains('open');
-        document.querySelectorAll('.faq-row').forEach(r => r.classList.remove('open'));
-        if (!wasOpen) row.classList.add('open');
-      });
-    });
+    function getSelectedCplDate() {
+      const select = document.getElementById('cpl-date-select');
+      if (!select) return "";
+      const option = select.options[select.selectedIndex];
+      return option ? option.textContent.trim() : select.value;
+    }
 
-    // Tally.so + Stripe Registration Modal
-    const regModal = document.getElementById('reg-modal');
-    const modalSelectedDate = document.getElementById('modal-selected-date');
-    const modalSelectedPrice = document.getElementById('modal-selected-price');
-    const tallyContainer = document.getElementById('tally-container');
+    function openRegModal(courseName, selectedDate = "") {
+      const modal = document.getElementById('reg-modal');
+      const titleEl = document.getElementById('modal-course-title');
+      const container = document.getElementById('reg-container');
 
-    function openRegistrationModal(className, price) {
-      modalSelectedDate.textContent = className;
-      modalSelectedPrice.textContent = price;
+      titleEl.textContent = selectedDate ? `${courseName} · ${selectedDate}` : courseName;
 
-      if (TALLY_FORM_ID && TALLY_FORM_ID.trim() !== "") {
-        const encodedCourse = encodeURIComponent(className);
-        tallyContainer.innerHTML = `
+      if (REGISTRATION_FORM_ID && REGISTRATION_FORM_ID.trim() !== "") {
+        const params = new URLSearchParams({
+          alignLeft: "1",
+          hideTitle: "1",
+          transparentBackground: "1",
+          dynamicHeight: "1",
+          course: courseName
+        });
+        if (selectedDate) {
+          params.set("session_date", selectedDate);
+        }
+
+        container.innerHTML = `
           <iframe
-            data-tally-src="https://tally.so/embed/${TALLY_FORM_ID}?alignLeft=1&hideTitle=1&transparentBackground=1&dynamicHeight=1&class_date=${encodedCourse}"
-            loading="lazy"
+            src="https://tally.so/embed/${REGISTRATION_FORM_ID.trim()}?${params.toString()}"
             width="100%"
             height="480"
             frameborder="0"
             marginheight="0"
             marginwidth="0"
-            title="HotS Emergency Management Registration">
+            title="Course Registration Form">
           </iframe>
         `;
-        if (typeof Tally !== 'undefined') {
-          Tally.loadEmbeds();
-        }
+      } else {
+        const dateLine = selectedDate
+          ? `<p class="mt-1 text-sm font-semibold text-black">Requested Session Date: <span class="text-[#C8102E]">${selectedDate}</span></p>`
+          : "";
+
+        container.innerHTML = `
+          <div class="border-2 border-black bg-neutral-50 p-6">
+            <span class="inline-block px-2.5 py-1 bg-[#F59E0B] text-black font-display font-bold text-xs uppercase tracking-wider mb-3">
+              Session Selection
+            </span>
+            <p class="font-bold text-black text-lg">Selected Course: <span class="text-[#C8102E]">${courseName}</span></p>
+            ${dateLine}
+            <p class="mt-3 text-sm text-neutral-700 leading-relaxed">
+              Your selected course and session date are ready for registration. Connect your registration endpoint or form ID in <code class="bg-neutral-200 px-1.5 py-0.5 text-xs">REGISTRATION_FORM_ID</code> to embed the live form directly inside this window.
+            </p>
+            <div class="mt-6 flex justify-end">
+              <button onclick="closeRegModal()" class="px-6 py-2.5 bg-black text-white font-display font-bold uppercase text-xs tracking-wider">
+                Close Window
+              </button>
+            </div>
+          </div>
+        `;
       }
 
-      regModal.classList.remove('hidden');
-      regModal.classList.add('flex');
-      document.body.style.overflow = 'hidden';
+      modal.classList.remove('hidden');
     }
 
-    function closeRegistrationModal() {
-      regModal.classList.add('hidden');
-      regModal.classList.remove('flex');
-      document.body.style.overflow = '';
+    function closeRegModal() {
+      document.getElementById('reg-modal').classList.add('hidden');
     }
 
-    regModal.addEventListener('click', (e) => {
-      if (e.target === regModal) closeRegistrationModal();
+    // Close modal when clicking outside the dialog box or pressing Escape
+    document.getElementById('reg-modal').addEventListener('click', function (e) {
+      if (e.target === this) closeRegModal();
     });
-
-    document.addEventListener('keydown', (e) => {
-      if (e.key === 'Escape' && !regModal.classList.contains('hidden')) {
-        closeRegistrationModal();
-      }
+    document.addEventListener('keydown', function (e) {
+      if (e.key === 'Escape') closeRegModal();
     });
   </script>
 </body>
