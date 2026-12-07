@@ -23,6 +23,14 @@
 </head>
 <body class="antialiased selection:bg-[#C8102E] selection:text-white">
 
+  <!-- Top Utility / Safety Notice Bar -->
+  <div class="bg-[#0A0A0A] text-white border-b border-neutral-800 text-xs uppercase tracking-widest py-2 px-4">
+    <div class="max-w-6xl mx-auto flex flex-col sm:flex-row justify-between items-center gap-1">
+      <span class="text-[#F59E0B] font-semibold">Detroit &amp; Southeast Michigan · Heavy on the Safety</span>
+      <span class="text-neutral-300">Michigan State-Compliant CPL Certification</span>
+    </div>
+  </div>
+
   <!-- Sticky Editorial Header -->
   <header class="sticky top-0 z-40 bg-[#0A0A0A] text-white border-b-2 border-[#C8102E]">
     <div class="max-w-6xl mx-auto px-4 sm:px-6 h-20 flex items-center justify-between">
@@ -33,6 +41,9 @@
         </div>
         <div>
           <span class="font-display font-bold text-xl sm:text-2xl uppercase tracking-wide block leading-none">
+            HotS Emergency Management
+          </span>
+          <span class="text-[11px] uppercase tracking-[0.2em] text-[#F59E0B] font-semibold block mt-0.5">
             Heavy on the Safety
           </span>
         </div>
@@ -111,14 +122,13 @@
         </div>
       </div>
 
-     <!-- PHOTO SLOT 1: Hero Image -->
+      <!-- PHOTO SLOT 1: Hero Image -->
       <div id="hero-photo" class="mt-12 md:mt-16">
         <img
           src="images/classroom.jpg"
           alt="HotS Emergency Management firearms safety and Michigan CPL classroom instruction"
           class="w-full max-h-[540px] object-cover object-bottom border-2 border-neutral-700 mx-auto"
         />
-      </div>
       </div>
     </div>
   </section>
@@ -172,13 +182,13 @@
                 Complete Michigan state-compliant training required to apply for your Concealed Pistol License. Covers firearm safety, defensive pistol fundamentals, Michigan self-defense law, and live-fire range qualification.
               </p>
 
-              <!-- CPL Weekend Date Selector (12-11-2026 through 02-20-2027, Fri/Sat/Sun) -->
+              <!-- CPL Date Selector -->
               <div class="mt-5">
                 <label for="cpl-date-select" class="block text-xs font-display font-bold uppercase tracking-wider text-black mb-1.5">
-                  Select Class Date (Fri / Sat / Sun)
+                  Select Class Date
                 </label>
                 <select id="cpl-date-select" class="w-full border-2 border-black bg-neutral-50 px-3.5 py-2.5 text-sm font-semibold text-black focus:outline-none focus:border-[#C8102E]">
-                  <!-- Populated automatically via script for 12-11-2026 to 02-20-2027 -->
+                  <!-- Populated automatically via script -->
                 </select>
               </div>
 
@@ -373,7 +383,7 @@
             <span class="text-[#C8102E] text-2xl group-open:rotate-45 transition-transform">+</span>
           </summary>
           <p class="mt-4 text-neutral-800 text-base leading-relaxed">
-            Bring a valid government-issued photo ID and a positive attitude.
+            Bring a valid government-issued photo ID, eye and ear protection, closed-toe shoes, a crew-neck shirt (no low-cut tops on the firing line), and a positive attitude.
           </p>
         </details>
 
@@ -482,154 +492,4 @@
       <div class="bg-[#0A0A0A] text-white px-6 py-4 flex items-center justify-between border-b-2 border-[#C8102E]">
         <div>
           <span class="text-[11px] uppercase tracking-widest text-[#F59E0B] font-bold block">Course Registration</span>
-          <h3 id="modal-course-title" class="font-display font-bold text-xl uppercase tracking-wide">
-            Michigan Concealed Carry (CPL) — $99
-          </h3>
-        </div>
-        <button onclick="closeRegModal()" class="text-neutral-400 hover:text-white text-2xl leading-none px-2" aria-label="Close modal">
-          &times;
-        </button>
-      </div>
-
-      <div id="reg-container" class="w-full h-[620px] bg-[#0A0A0A]">
-        <!-- Cal.com inline embed mounts here -->
-      </div>
-    </div>
-  </div>
-
-  <!-- Tally Auto-Height Embed Script -->
-  <script async src="https://tally.so/widgets/embed.js"></script>
-
-  <!-- Cal.com Embed Loader -->
-  <script type="text/javascript">
-    (function (C, A, L) {
-      let p = function (a, ar) { a.q.push(ar); };
-      let d = C.document;
-      C.Cal = C.Cal || function () {
-        let cal = C.Cal;
-        let ar = arguments;
-        if (!cal.loaded) {
-          cal.ns = {};
-          cal.q = cal.q || [];
-          d.head.appendChild(d.createElement("script")).src = A;
-          cal.loaded = true;
-        }
-        if (ar[0] === L) {
-          const api = function () { p(api, arguments); };
-          const namespace = ar[1];
-          api.q = api.q || [];
-          if (typeof namespace === "string") {
-            cal.ns[namespace] = cal.ns[namespace] || api;
-            p(cal.ns[namespace], ar);
-            p(cal, ["initNamespace", namespace]);
-          } else p(cal, ar);
-          return;
-        }
-        p(cal, ar);
-      };
-    })(window, "https://app.cal.com/embed/embed.js", "init");
-
-    Cal.config = Cal.config || {};
-    Cal.config.forwardQueryParams = true;
-  </script>
-
-  <script>
-    // Set current footer year
-    document.getElementById('year').textContent = new Date().getFullYear();
-
-    // Cal.com links (Michigan CPL wired to hotsfip/cpl; update the other two slugs once created)
-    const CAL_LINKS = {
-      "Michigan Concealed Carry (CPL) — $99": { ns: "cpl", calLink: "hotsfip/cpl" },
-      "Concealed Carry 2.0 — $50": { ns: "cc2", calLink: "hotsfip/concealed-carry-2" },
-      "1-on-1 Private Track": { ns: "private", calLink: "hotsfip/private-track" }
-    };
-
-    // Populate Michigan CPL dates: Every Fri (5), Sat (6), Sun (0) from 12-11-2026 through 02-20-2027
-    (function populateCplDates() {
-      const select = document.getElementById('cpl-date-select');
-      if (!select) return;
-
-      const start = new Date(2026, 11, 11);
-      const end = new Date(2027, 1, 20);
-      const formatter = new Intl.DateTimeFormat('en-US', {
-        weekday: 'long',
-        month: 'long',
-        day: 'numeric',
-        year: 'numeric'
-      });
-
-      for (let d = new Date(start); d <= end; d.setDate(d.getDate() + 1)) {
-        const day = d.getDay();
-        if (day === 5 || day === 6 || day === 0) {
-          const mm = String(d.getMonth() + 1).padStart(2, '0');
-          const dd = String(d.getDate()).padStart(2, '0');
-          const yyyy = d.getFullYear();
-          const opt = document.createElement('option');
-          opt.value = `${yyyy}-${mm}-${dd}`;
-          opt.textContent = `${formatter.format(d)} (${mm}-${dd}-${yyyy})`;
-          select.appendChild(opt);
-        }
-      }
-    })();
-
-    function toggleMobileMenu() {
-      const menu = document.getElementById('mobile-menu');
-      const btn = document.getElementById('mobile-menu-btn');
-      const isHidden = menu.classList.toggle('hidden');
-      btn.setAttribute('aria-expanded', String(!isHidden));
-    }
-
-    function getSelectedDate(selectId) {
-      const select = document.getElementById(selectId);
-      if (!select) return "";
-      return select.value; // Returns YYYY-MM-DD (e.g., 2026-12-11)
-    }
-
-    function openRegModal(courseName, selectedDate = "") {
-      const modal = document.getElementById('reg-modal');
-      const titleEl = document.getElementById('modal-course-title');
-      const container = document.getElementById('reg-container');
-      const eventCfg = CAL_LINKS[courseName] || CAL_LINKS["Michigan Concealed Carry (CPL) — $99"];
-      const mountId = `my-cal-inline-${eventCfg.ns}`;
-
-      titleEl.textContent = selectedDate ? `${courseName} · ${selectedDate}` : courseName;
-
-      // Fresh mount container each time so selected dates always re-initialize cleanly
-      container.innerHTML = `<div style="width:100%;height:100%;overflow:scroll" id="${mountId}"></div>`;
-
-      const inlineConfig = {
-        layout: "month_view",
-        useSlotsViewOnSmallScreen: "true"
-      };
-      if (selectedDate) {
-        inlineConfig.date = selectedDate;
-      }
-
-      Cal("init", eventCfg.ns, { origin: "https://app.cal.com" });
-      Cal.ns[eventCfg.ns]("inline", {
-        elementOrSelector: `#${mountId}`,
-        config: inlineConfig,
-        calLink: eventCfg.calLink
-      });
-      Cal.ns[eventCfg.ns]("ui", {
-        theme: "dark",
-        hideEventTypeDetails: false,
-        layout: "month_view"
-      });
-
-      modal.classList.remove('hidden');
-    }
-
-    function closeRegModal() {
-      document.getElementById('reg-modal').classList.add('hidden');
-    }
-
-    document.getElementById('reg-modal').addEventListener('click', function (e) {
-      if (e.target === this) closeRegModal();
-    });
-    document.addEventListener('keydown', function (e) {
-      if (e.key === 'Escape') closeRegModal();
-    });
-  </script>
-</body>
-</html>
+          <h3 id="modal-course-title" class="font-display
